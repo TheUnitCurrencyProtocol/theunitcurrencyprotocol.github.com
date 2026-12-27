@@ -1,7 +1,0 @@
-Black Ops One Regular, Version 1.004
-Official Google Fonts upstream pinned commit: c955bed3517ad3d8606a8b0105d27538309fb70d
-https://github.com/googlefonts/Black-Ops/tree/c955bed3517ad3d8606a8b0105d27538309fb70d
-Font: fonts/ttf/BlackOpsOne-Regular.ttf
-SHA-256 282A825B5F294377387E3969F765408157DBEA8DA0F5D0AAE68C6BC704B145B3
-License: OFL.txt, SIL Open Font License 1.1
-SHA-256 F67CA4A200424868EE8FCD5464D7B35AC1CBF7723F6BFDBD19A8524689FAB9A8
